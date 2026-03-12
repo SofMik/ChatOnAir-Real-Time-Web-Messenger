@@ -1,0 +1,43 @@
+# Composer dependencies
+/vendor/
+
+# Environment & config (секреты)
+config/config.php
+.env
+
+# Uploads — игнорируем всё, кроме дефолтных картинок
+public/uploads/*
+!public/uploads/avatars/
+!public/uploads/avatars/default-avatar.png
+!public/uploads/avatars/default-group.png
+!public/uploads/img/
+!public/uploads/img/sendBtn.png
+
+# Logs
+*.log
+
+# Cache
+cache/
+storage/
+*.cache
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+*.swp
+*.swo
+
+# Node (если вдруг появится фронт)
+node_modules/
+
+# PHPUnit (если будешь добавлять тесты)
+.phpunit.result.cache
